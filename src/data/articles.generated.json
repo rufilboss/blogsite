@@ -1,5 +1,13 @@
 [
   {
+    "title": "Helm vs Kustomize: Choose the Right Kubernetes Config",
+    "url": "https://reclear.io/blog/helm-vs-kustomize-kubernetes-configuration",
+    "platform": "Reclear",
+    "category": "Kubernetes",
+    "date": "Oct 26, 2026, 12:00 AM UTC",
+    "publishedAt": "2026-10-26T00:00:00.000Z"
+  },
+  {
     "title": "How to Prevent Poisoned GitHub Actions Dependencies",
     "url": "https://www.freecodecamp.org/news/how-to-prevent-poisoned-github-actions-dependencies/",
     "platform": "freeCodeCamp",
