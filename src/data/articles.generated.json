@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Enforce Guardrails with AWS SCPs Without Breaking Delivery",
+    "url": "https://dev.to/rufilboss/how-to-enforce-guardrails-with-aws-scps-without-breaking-delivery-5h8g",
+    "platform": "Dev.to",
+    "category": "AWS",
+    "date": "Nov 26, 2026, 12:54 PM UTC",
+    "publishedAt": "2026-11-26T12:54:57.000Z"
+  },
+  {
     "title": "Helm vs Kustomize: Choose the Right Kubernetes Config",
     "url": "https://reclear.io/blog/helm-vs-kustomize-kubernetes-configuration",
     "platform": "Reclear",
@@ -174,13 +182,5 @@
     "category": "DevSecOps",
     "date": "Dec 24, 2025, 9:57 PM UTC",
     "publishedAt": "2025-12-24T21:57:09.000Z"
-  },
-  {
-    "title": "A Practical Guide to Organizing an AWS Community Day (From Scratch)",
-    "url": "https://dev.to/rufilboss/a-practical-guide-to-organizing-an-aws-community-day-from-scratch-1ao4",
-    "platform": "Dev.to",
-    "category": "AWS",
-    "date": "Dec 23, 2025, 11:59 AM UTC",
-    "publishedAt": "2025-12-23T11:59:50.000Z"
   }
 ]
