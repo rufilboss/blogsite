@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to Automate S3 Security Remediation with Amazon Macie and AWS Lambda",
+    "url": "https://dev.to/rufilboss/how-to-automate-s3-security-remediation-with-amazon-macie-and-aws-lambda-gb6",
+    "platform": "Dev.to",
+    "category": "AWS",
+    "date": "Dec 29, 2026, 2:37 PM UTC",
+    "publishedAt": "2026-12-29T14:37:19.000Z"
+  },
+  {
     "title": "How to Enforce Guardrails with AWS SCPs Without Breaking Delivery",
     "url": "https://dev.to/rufilboss/how-to-enforce-guardrails-with-aws-scps-without-breaking-delivery-5h8g",
     "platform": "Dev.to",
@@ -174,13 +182,5 @@
     "category": "Kubernetes",
     "date": "Mar 4, 2026, 11:27 AM UTC",
     "publishedAt": "2026-03-04T11:27:47.000Z"
-  },
-  {
-    "title": "Are You Planning to Get Into DevOps in 2026? A Practical Guide for the Real World",
-    "url": "https://dev.to/rufilboss/are-you-planning-to-get-into-devops-in-2026-a-practical-guide-for-the-real-world-3blb",
-    "platform": "Dev.to",
-    "category": "DevSecOps",
-    "date": "Dec 24, 2025, 9:57 PM UTC",
-    "publishedAt": "2025-12-24T21:57:09.000Z"
   }
 ]
